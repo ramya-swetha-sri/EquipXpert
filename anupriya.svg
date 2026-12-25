@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="80" fill="#9333ea"/>
+  <circle cx="80" cy="65" r="32" fill="#e9d5ff"/>
+  <path d="M35 145c5-31 23-48 45-48s40 17 45 48" fill="#f3e8ff"/>
+  <text x="80" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#581c87">A</text>
+</svg>
